@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.4.1-checkpoint",
-  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.1-checkpoint.apk",
-  "notes": "0.4.1-checkpoint: update feed now lives in the public roadahead-updates repo."
+  "versionCode": 8,
+  "versionName": "0.4.3-checkpoint",
+  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.3-checkpoint.apk",
+  "notes": "0.4.3-checkpoint: RA launcher icon + fix for Settings switches not repainting (black-screen toggle)."
 }
