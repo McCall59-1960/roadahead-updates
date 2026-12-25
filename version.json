@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.4.4-checkpoint",
-  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.4-checkpoint.apk",
-  "notes": "0.4.4-checkpoint: night palette \u2014 dark slate background, lighter slate panes, off-white text (protects driver night vision)."
+  "versionCode": 11,
+  "versionName": "0.4.6-checkpoint",
+  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.6-checkpoint.apk",
+  "notes": "0.4.6-checkpoint: night-palette chip fix (dark ink on yellow) + maker's mark: Apps by Design, a subsidiary of McCall Industries."
 }
