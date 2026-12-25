@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.4.3-checkpoint",
-  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.3-checkpoint.apk",
-  "notes": "0.4.3-checkpoint: RA launcher icon + fix for Settings switches not repainting (black-screen toggle)."
+  "versionCode": 9,
+  "versionName": "0.4.4-checkpoint",
+  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.4-checkpoint.apk",
+  "notes": "0.4.4-checkpoint: night palette \u2014 dark slate background, lighter slate panes, off-white text (protects driver night vision)."
 }
