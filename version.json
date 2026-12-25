@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.4.6-checkpoint",
-  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.6-checkpoint.apk",
-  "notes": "0.4.6-checkpoint: night-palette chip fix (dark ink on yellow) + maker's mark: Apps by Design, a subsidiary of McCall Industries."
+  "versionCode": 12,
+  "versionName": "0.4.7-checkpoint",
+  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.7-checkpoint.apk",
+  "notes": "Build 12: her name wears the TM now - THE ROAD AHEAD(TM) on the Route header, the agreement title, and the Settings line. Same app, same settings, installs right over build 11."
 }
