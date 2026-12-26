@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.4.7-checkpoint",
-  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.7-checkpoint.apk",
-  "notes": "Build 12: her name wears the TM now - THE ROAD AHEAD(TM) on the Route header, the agreement title, and the Settings line. Same app, same settings, installs right over build 11."
+  "versionCode": 13,
+  "versionName": "0.4.8-checkpoint",
+  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.8-checkpoint-v13.apk",
+  "notes": "Build 13: the speed readout now zeroes at a stop. Caught by the Captain at a red light on the Best Buy run - it bled 18 to 7 MPH and never landed. Standstill rule + deadband under 3 MPH; rolling speeds unchanged."
 }
