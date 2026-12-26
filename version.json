@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.4.9-checkpoint",
-  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.9-checkpoint-v14.apk",
-  "notes": "Build 14: road name now keeps up with the truck - it re-checks every 800 feet or so instead of once a mile, retries fast when the map service misses, and marks itself (checking...) when it is behind. Speed pickup is sharper too; the zero at a stop stays. Caught by the Captain on the Bobby Jones Expressway."
+  "versionCode": 15,
+  "versionName": "0.5.0-checkpoint",
+  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.5.0-checkpoint-v15.apk",
+  "notes": "Build 15: the road name now comes from the phone's own map service (the same well Google Maps drinks from) instead of the free public server that was stalling for minutes - road names should change as you turn. Also: the mile marker switch now sets itself from your heading - north or east, markers count up; south or west, down - and you can still flip it. Speed left exactly as the Captain approved it."
 }
