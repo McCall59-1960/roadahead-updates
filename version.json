@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.4.8-checkpoint",
-  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.8-checkpoint-v13.apk",
-  "notes": "Build 13: the speed readout now zeroes at a stop. Caught by the Captain at a red light on the Best Buy run - it bled 18 to 7 MPH and never landed. Standstill rule + deadband under 3 MPH; rolling speeds unchanged."
+  "versionCode": 14,
+  "versionName": "0.4.9-checkpoint",
+  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.4.9-checkpoint-v14.apk",
+  "notes": "Build 14: road name now keeps up with the truck - it re-checks every 800 feet or so instead of once a mile, retries fast when the map service misses, and marks itself (checking...) when it is behind. Speed pickup is sharper too; the zero at a stop stays. Caught by the Captain on the Bobby Jones Expressway."
 }
