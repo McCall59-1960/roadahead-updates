@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.5.0-checkpoint",
-  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.5.0-checkpoint-v15.apk",
-  "notes": "Build 15: the road name now comes from the phone's own map service (the same well Google Maps drinks from) instead of the free public server that was stalling for minutes - road names should change as you turn. Also: the mile marker switch now sets itself from your heading - north or east, markers count up; south or west, down - and you can still flip it. Speed left exactly as the Captain approved it."
+  "versionCode": 16,
+  "versionName": "0.5.1-checkpoint",
+  "apkUrl": "https://raw.githubusercontent.com/McCall59-1960/roadahead-updates/main/roadahead-0.5.1-checkpoint-v16.apk",
+  "notes": "Build 16: the road-name lookup now runs on a hard clock - if the map service does not answer in about three seconds, the app hangs up and asks the other service, and an answer that arrives after you have already rolled on is thrown away instead of nailing an old name to the screen. Road names should change as you turn. Speed and mile markers unchanged from build 15."
 }
